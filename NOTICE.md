@@ -1,0 +1,11 @@
+# Sources and terms for ALB-HTR v9
+
+Use this experimental checkpoint for noncommercial research. Keep this notice with the package. This is an adapted model. The original authors have not endorsed it.
+
+- Base network adapted from [McCATMuS by Alix Chagué](https://zenodo.org/records/13788177), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The recognition weights were fine-tuned on handwritten lines and the inference pipeline was adapted for Albanian.
+- Auxiliary optical training used 1,089 lines from the official training partition of [IAM Handwriting Database by U.-V. Marti and H. Bunke](https://zenodo.org/records/19003721), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Cite [Marti and Bunke, 2002](https://doi.org/10.1007/s100320200071). We sampled up to four lines per writer, replaced word separators and normalized some spaces before punctuation.
+- Albanian training includes historical facsimiles from the [National Library of Albania](https://www.bksh.al/), [Shkolla Normale e Elbasanit](https://www.shkollanormale.al/), the [Lord Albanian Collection](https://mpc.chs.harvard.edu/), [ADSH](https://adsh.al/) and other previously collected public letters. No source document, transcription list or evaluation scan is distributed. Rights to the source material remain with the respective holders.
+- The word counts and character statistics in ngram.json.gz are derived from [FrequencyWords by Hermit Dave, Albanian 2018](https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/sq/sq_50k.txt), based on OpenSubtitles, and the Albanian Wikipedia counts below. Text was normalized and weighted for decoding. This derived table is distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- sq.json.gz contains aggregated counts of selected words and word pairs derived from [Albanian Wikipedia contributors, Wikimedia snapshot 20231101.sq](https://huggingface.co/datasets/wikimedia/wikipedia/tree/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.sq), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Counts were lowercased, tokenized and frequency filtered.
+
+Source licenses apply to their respective materials. No blanket commercial license or independent certification is claimed. Model output can contain transcription errors. Check the image before relying on it.

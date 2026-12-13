@@ -1,0 +1,4 @@
+*.pt binary
+*.gz binary
+*.py -text
+*.json -text
